@@ -12,7 +12,7 @@ struct ArmBridgeStreamApp: App {
         WindowGroup {
             NavigationStack {
                 List {
-                    Section("Own-PC Remote Workbench (App Store 4.2.7)") {
+                    Section("Own-PC Remote Workbench") {
                         Text("Connect exclusively to your own LAN PC running a compatible local streaming host. No cloud rental or third-party catalog.")
                             .font(.footnote)
                             .foregroundStyle(.secondary)

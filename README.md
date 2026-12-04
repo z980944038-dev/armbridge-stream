@@ -1,14 +1,19 @@
-# ArmBridge Stream (Clean-Room App Store Touch Remote MVP)
+# ArmBridge Stream
 
-**ArmBridge Stream** is a 100% clean-room iOS / iPadOS low-latency remote desktop & custom touch-controller workbench for connecting exclusively to the user's own LAN/self-hosted PC (compliant with Apple App Store Guidelines 4.2.7 & 3.1.1).
+**ArmBridge Stream** 是一款面向 iOS / iPadOS 的低延迟局域网自建 PC 远程桌面与自定义触控工作台（100% 干净室原生 Swift 6 实现）。
 
-## Core Architecture & Legal Cleanliness
-- **Zero Copyleft / Clean-Room Only**: Built strictly on Apple native frameworks (`SwiftUI`, `Network`, `CryptoKit`, `VideoToolbox`, `StoreKit`). Contains zero copyleft code and zero third-party game trademarks or assets.
-- **Original Dark-Glass Touch HUD (`TouchHUDModel`)**: Virtual joystick, 3x3 + 1x3 radial/grid action pad, standalone external pointer/mouse toggle, drag-and-scale layout editor, and JSON slot sync compatible with `armbridge-pro-cloud` (`<= 256 KiB` encrypted sync).
-- **StoreKit 2 Native Monetization**: Eligible for the Apple Small Business Program (15% IAP fee). Free tier includes full local PC connection, base touch overlay, and 1 layout preset; Pro unlocks unlimited presets, 120Hz HDR decode config, chord bindings, and encrypted cloud layout sync.
+An original, 100% clean-room iOS / iPadOS remote desktop & customizable virtual touch-controller workbench for connecting exclusively to your own LAN/self-hosted PC.
 
-## Verify Locally
+## 核心特性 / Highlights
+- **原创暗黑玻璃虚拟触控 HUD (`TouchHUDModel`)**：虚拟摇杆、3×3 + 1×3 悬浮操作键位盘、独立外置指针模式开关、归一化坐标编辑器与 JSON 布局槽位导入/导出。
+- **100% 原生苹果框架干净室实现**：仅基于 `SwiftUI`、`Network`、`CryptoKit`、`VideoToolbox` 与 `StoreKit`，零传染性开源代码、零第三方受版权保护资产。
+- **本地自有主机直连**：通过 Bonjour 局域网发现与 CryptoKit 证书指纹配对，仅连接用户本人局域网/自建 PC。
+
+## 本地验证 / Build & Test
 ```bash
 swift test
 bash scripts/check-stream-compliance.sh
 ```
+
+## 开源许可 / License
+MIT License — see [LICENSE](LICENSE).
